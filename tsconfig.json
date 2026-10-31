@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": [
+      "node"
+    ],
+    "resolveJsonModule": true
+  },
+  "include": [
+    "app/page.tsx",
+    "lib/models.ts",
+    "local/main.tsx",
+    "vite.local.config.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist-local",
+    "local-data"
+  ]
+}
