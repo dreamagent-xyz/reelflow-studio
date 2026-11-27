@@ -16,7 +16,7 @@ Install Node.js **24+** using [Node.js guidance](https://nodejs.org/en/download)
 ## 2. Install Reelflow
 
 ```bash
-git clone https://github.com/vikrant-project/reelflow-studio.git
+git clone https://github.com/dreamagent-xyz/reelflow-studio.git
 cd reelflow-studio
 npm ci
 npx playwright install chromium

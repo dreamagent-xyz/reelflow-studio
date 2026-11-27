@@ -10,7 +10,7 @@ Choose [Windows](setup/WINDOWS.md), [macOS](setup/MACOS.md), [Ubuntu](setup/UBUN
 - Playwright Chromium or a compatible installed Chrome/Edge browser.
 
 ```bash
-git clone https://github.com/vikrant-project/reelflow-studio.git
+git clone https://github.com/dreamagent-xyz/reelflow-studio.git
 cd reelflow-studio
 npm ci
 npx playwright install chromium

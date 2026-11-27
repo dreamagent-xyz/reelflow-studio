@@ -22,7 +22,7 @@ ffprobe -version
 ## 2. Install and run
 
 ```bash
-git clone https://github.com/vikrant-project/reelflow-studio.git
+git clone https://github.com/dreamagent-xyz/reelflow-studio.git
 cd reelflow-studio
 npm ci
 npx playwright install chromium

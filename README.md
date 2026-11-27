@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/assets/banner.svg" alt="Reelflow Studio — Create. Plan. Publish." width="100%"></p>
 
 <p align="center">
-<a href="https://github.com/vikrant-project/reelflow-studio/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/vikrant-project/reelflow-studio/actions/workflows/ci.yml/badge.svg"></a>
+<a href="https://github.com/dreamagent-xyz/reelflow-studio/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/dreamagent-xyz/reelflow-studio/actions/workflows/ci.yml/badge.svg"></a>
 <img alt="Node.js 24+" src="https://img.shields.io/badge/Node.js-24%2B-43853d?style=flat-square">
 <img alt="React + TypeScript" src="https://img.shields.io/badge/React-TypeScript-8371c9?style=flat-square">
 <img alt="Local first" src="https://img.shields.io/badge/storage-local--first-b7a3dd?style=flat-square">
@@ -40,7 +40,7 @@ Reelflow brings a React dashboard, a local Node.js service, SQLite storage, FFmp
 Install [Node.js 24+](https://nodejs.org/en/download), Git, [FFmpeg and FFprobe](https://ffmpeg.org/download.html), and a working desktop environment.
 
 ```bash
-git clone https://github.com/vikrant-project/reelflow-studio.git
+git clone https://github.com/dreamagent-xyz/reelflow-studio.git
 cd reelflow-studio
 npm ci
 npx playwright install chromium
